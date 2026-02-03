@@ -1,0 +1,2 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","23926","test_booking_flow","tests","2026-02-03","passed","2026-02-03","TestPractoBooking","test_practo_flow","",""
